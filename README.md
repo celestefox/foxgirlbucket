@@ -9,8 +9,8 @@ A [Scoop](https://scoop.sh) bucket made because an app wasn't in an official sco
 After manifests have been committed and pushed, run the following:
 
 ```pwsh
-scoop bucket add foxgirlbucket https://github.com/celestefox/foxgirlbucket
-scoop install foxgirlbucket/<manifestname>
+scoop bucket add foxgirl https://github.com/celestefox/foxgirlbucket
+scoop install foxgirl/<manifestname>
 ```
 
 ## How do I contribute new manifests?
